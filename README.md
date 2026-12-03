@@ -5,7 +5,7 @@ modified file today
 
 !A website for a balloon decoration business where customers can explore decoration designs, view packages, and submit booking enquiries for special occasions.
 
-## ✨ Features!
+# ✨ Features!
 
 ### 🎉 Decoration Services!!
 - Birthday Decorations
