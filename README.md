@@ -77,7 +77,7 @@ The booking form can collect:
 
 - Customer Name
 - Phone Number
-- Event Type
+- Event Type!
 - Event Date
 - Event Location
 - Decoration Package
