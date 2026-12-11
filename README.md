@@ -18,7 +18,7 @@ modified file today!
 - Custom Event Decorations
 
 ### 👤 Customer Features!!
-- Browse decoration designs and themes
+- Browse decoration designs and themes!
 - View decoration packages
 - Check package details and pricing
 - Submit booking enquiries
