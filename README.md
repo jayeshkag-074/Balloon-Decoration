@@ -31,7 +31,7 @@ modified file today!
 - Manage bookings
 - Update package prices and availability
 
-## 🛠️ Technologies Used!
+## 🛠️ Technologies Used!!
 
 - HTML5
 - CSS3
