@@ -1,16 +1,16 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Balloon-Decoration
-!this is a website for decoration business.
-modified file today!!!
+this is a website for decoration business.
+modified file today
 # 🎈 Balloon Decoration Service
 
 A website for a balloon decoration business where customers can explore decoration designs, view packages, and submit booking enquiries for special occasions.
 
-# ✨! Features
+# ✨ Features
 
 ### 🎉 Decoration Services
 - Birthday Decorations
-- Anniversary Decorations!
+- Anniversary Decorations
 - Baby Shower Decorations
 - Wedding and Engagement Decorations
 - Balloon Arches and Backdrops
@@ -18,33 +18,33 @@ A website for a balloon decoration business where customers can explore decorati
 - Custom Event Decorations
 
 ### 👤 Customer Features
-- Browse decoration designs and themes!
+- Browse decoration designs and themes
 - View decoration packages
 - Check package details and pricing
 - Submit booking enquiries
 - Provide event date and location
 - Request customized decorations
 
-### 🔐 Admin Features (If Implemented)!
+### 🔐 Admin Features (If Implemented)
 - Add, update, and delete decoration packages
 - Manage customer enquiries
 - Manage bookings
 - Update package prices and availability
 
-## 🛠️ Technologies Used!!
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - Git and GitHub
 
-### Optional Full-Stack Technologies!
+### Optional Full-Stack Technologies
 - Angular
 - Java
 - Spring Boot
 - MySQL
 
-## 📁 Project Structure!
+## 📁 Project Structure
 
 ```text
 balloon-decoration/
@@ -57,22 +57,22 @@ balloon-decoration/
 └── README.md
 ```
 
-## 🚀 Getting Started!
+## 🚀 Getting Started
 
-### 1. Clone the Repository!
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd balloon-decoration
 ```
 
-### 2. Run the Project!
+### 2. Run the Project
 
 Open `index.html` in your browser.
 
 You can also use the Live Server extension in Visual Studio Code.
 
-## 📅 Booking Details!
+## 📅 Booking Details
 
 The booking form can collect:
 
@@ -94,7 +94,7 @@ Add your project screenshots here:
 
 ![Booking Form](images/booking-form.png)
 
-## 🔮 Future Enhancements!
+## 🔮 Future Enhancements
 
 - Online booking system
 - WhatsApp integration
