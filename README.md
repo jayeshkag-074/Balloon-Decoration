@@ -1,14 +1,14 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
-!# Balloon-Decoration !!!!!!
-!this is a website for decoration business.!
+# Balloon-Decoration
+!this is a website for decoration business.
 modified file today!!!
-# 🎈 Balloon Decoration Service!!!
+# 🎈 Balloon Decoration Service
 
-!A website for a balloon decoration business where customers can explore decoration designs, view packages, and submit booking enquiries for special occasions.
+A website for a balloon decoration business where customers can explore decoration designs, view packages, and submit booking enquiries for special occasions.
 
-# ✨! Features!!!
+# ✨! Features
 
-### 🎉 Decoration Services!!!
+### 🎉 Decoration Services
 - Birthday Decorations
 - Anniversary Decorations!
 - Baby Shower Decorations
@@ -17,7 +17,7 @@ modified file today!!!
 - Room Decorations
 - Custom Event Decorations
 
-### 👤 Customer Features!!
+### 👤 Customer Features
 - Browse decoration designs and themes!
 - View decoration packages
 - Check package details and pricing
